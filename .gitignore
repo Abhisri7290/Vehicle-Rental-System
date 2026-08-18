@@ -1,0 +1,11 @@
+# Java compiled files
+*.class
+
+# Eclipse compiled output
+bin/
+
+# Eclipse settings
+.settings/
+
+# VS Code
+.vscode/
